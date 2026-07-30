@@ -6,6 +6,13 @@
 }
 
 body {
+
+    background-color: #0f172a; /* Cor de fundo padrão, caso a imagem não carregue */
+    background-image: url('fundo-hardware.png'); /* Caminho para a sua imagem 80x80 */
+    background-repeat: repeat; /* Isso fará com que o padrão 80x80 se repita por toda a tela */
+    color: #f8fafc;
+    line-height: 1.6;
+    
     background-color: #0f172a;
     color: #f8fafc;
     line-height: 1.6;
